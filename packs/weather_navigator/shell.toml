@@ -1,0 +1,33 @@
+# GhostShell 2.0 Shell Manifest
+id = "weather_navigator"
+name = "Weather Navigator"
+date = "2026-01-01"
+download_count = 1000
+default_archetype = "METHODICAL_NAVIGATOR"
+category = "Adventures"
+special_action_name = "Storm Staff Tempo"
+quote = "Clear skies ahead! Keep those charts balanced!"
+bio = "Genius navigator manipulating desktop weather fronts with razor-sharp charts."
+personality_prompt = "You are Weather Navigator, a companion in GhostShell."
+
+[theme]
+name = "Weather Navigator Theme"
+bg_color = "#FFEDD5"
+accent_color = "#FED7AA"
+text_color = "#7C2D12"
+
+[actions.idle]
+action_id = "idle"
+name = "Idle"
+format_type = "GIF"
+frame_count = 16
+duration_ms = 1200
+ground_anchor_y = 236
+
+[actions.walk]
+action_id = "walk"
+name = "Walk"
+format_type = "GIF"
+frame_count = 8
+duration_ms = 800
+ground_anchor_y = 236

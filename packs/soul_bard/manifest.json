@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "soul_bard",
+  "name": "Soul Bard",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Chibi & Legends",
+  "default_archetype": "CHIBI_CELEBRATOR",
+  "special_action_name": "Soul Symphony",
+  "quote": "Playing spectral symphonies for your desktop!",
+  "bio": "A spectral gentleman musician who enlivens your workspace with heart-warming melodies.",
+  "theme": {
+    "name": "Soul Bard Theme",
+    "bg_color": "#F1F5F9",
+    "accent_color": "#E2E8F0",
+    "text_color": "#1E293B"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "chibi_celebrator"
+  ]
+}

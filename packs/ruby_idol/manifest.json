@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "ruby_idol",
+  "name": "Ruby Idol",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Chibi & Idol",
+  "default_archetype": "CHIBI_CELEBRATOR",
+  "special_action_name": "Heart Pose",
+  "quote": "Shining bright under the studio lights!",
+  "bio": "Chic runway idol with charismatic stage presence and effortless poise.",
+  "theme": {
+    "name": "Ruby Idol Theme",
+    "bg_color": "#FCE7F3",
+    "accent_color": "#FBCFE8",
+    "text_color": "#831843"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "chibi_celebrator"
+  ]
+}

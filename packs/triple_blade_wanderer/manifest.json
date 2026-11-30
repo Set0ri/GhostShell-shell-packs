@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "triple_blade_wanderer",
+  "name": "Triple Blade Wanderer",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Adventures",
+  "default_archetype": "STOIC_WANDERER",
+  "special_action_name": "Three-Blade Slash",
+  "quote": "Where is the taskbar? Don't tell me I'm lost again...",
+  "bio": "Disciplined master swordsman wielding three blades and an awful sense of direction.",
+  "theme": {
+    "name": "Triple Blade Wanderer Theme",
+    "bg_color": "#DCFCE7",
+    "accent_color": "#BBF7D0",
+    "text_color": "#14532D"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "stoic_wanderer"
+  ]
+}

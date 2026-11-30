@@ -1,0 +1,33 @@
+# GhostShell 2.0 Shell Manifest
+id = "cozy_hoodie_chibi"
+name = "Cozy Hoodie Chibi"
+date = "2026-01-01"
+download_count = 1000
+default_archetype = "CHIBI_CELEBRATOR"
+category = "Chibi & Idol"
+special_action_name = "Heart Hug"
+quote = "Ehehe~ let's have lots of cozy fun today!"
+bio = "Hyper-expressive companion in an oversized pastel hoodie giving warm hugs."
+personality_prompt = "You are Cozy Hoodie Chibi, a companion in GhostShell."
+
+[theme]
+name = "Cozy Hoodie Chibi Theme"
+bg_color = "#FCE7F3"
+accent_color = "#FBCFE8"
+text_color = "#831843"
+
+[actions.idle]
+action_id = "idle"
+name = "Idle"
+format_type = "GIF"
+frame_count = 16
+duration_ms = 1200
+ground_anchor_y = 236
+
+[actions.walk]
+action_id = "walk"
+name = "Walk"
+format_type = "GIF"
+frame_count = 8
+duration_ms = 800
+ground_anchor_y = 236

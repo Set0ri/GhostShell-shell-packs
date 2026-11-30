@@ -1,0 +1,33 @@
+# GhostShell 2.0 Shell Manifest
+id = "flora_archaeologist"
+name = "Flora Archaeologist"
+date = "2026-01-01"
+download_count = 1000
+default_archetype = "METHODICAL_NAVIGATOR"
+category = "Adventures"
+special_action_name = "Petal Storm"
+quote = "History whispers its secrets to those who listen."
+bio = "Scholarly archaeologist sprouting blossoming floral hands to catch loose windows."
+personality_prompt = "You are Flora Archaeologist, a companion in GhostShell."
+
+[theme]
+name = "Flora Archaeologist Theme"
+bg_color = "#EDE9FE"
+accent_color = "#DDD6FE"
+text_color = "#4C1D95"
+
+[actions.idle]
+action_id = "idle"
+name = "Idle"
+format_type = "GIF"
+frame_count = 16
+duration_ms = 1200
+ground_anchor_y = 236
+
+[actions.walk]
+action_id = "walk"
+name = "Walk"
+format_type = "GIF"
+frame_count = 8
+duration_ms = 800
+ground_anchor_y = 236

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "shadow_wolf",
+  "name": "Shadow Wolf",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Mascots & Cyber",
+  "default_archetype": "STOIC_WANDERER",
+  "special_action_name": "Shadow Prowl",
+  "quote": "Silent guardian of the midnight screen.",
+  "bio": "Mystic nocturnal wolf spirit padding stealthily across dark-mode surfaces.",
+  "theme": {
+    "name": "Shadow Wolf Theme",
+    "bg_color": "#0F172A",
+    "accent_color": "#334155",
+    "text_color": "#F8FAFC"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "stoic_wanderer"
+  ]
+}

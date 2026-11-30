@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "lunar_lounger",
+  "name": "Lunar Lounger",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Cyber & SciFi",
+  "default_archetype": "STOIC_WANDERER",
+  "special_action_name": "Moon Gazing",
+  "quote": "Peaceful rooftop breeze under moonlight.",
+  "bio": "Contemplative cyber companion lounging comfortably on your active window edges.",
+  "theme": {
+    "name": "Lunar Lounger Theme",
+    "bg_color": "#1E1B4B",
+    "accent_color": "#312E81",
+    "text_color": "#E0E7FF"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "stoic_wanderer"
+  ]
+}

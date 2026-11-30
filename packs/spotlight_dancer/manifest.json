@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "spotlight_dancer",
+  "name": "Spotlight Dancer",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Chibi & Idol",
+  "default_archetype": "CHIBI_CELEBRATOR",
+  "special_action_name": "Spotlight Kick",
+  "quote": "Hit the spotlight! Energy at maximum!",
+  "bio": "Magnetic main dancer bursting with sunshine energy and runway swagger.",
+  "theme": {
+    "name": "Spotlight Dancer Theme",
+    "bg_color": "#FFE4E6",
+    "accent_color": "#FECDD3",
+    "text_color": "#881337"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "chibi_celebrator"
+  ]
+}

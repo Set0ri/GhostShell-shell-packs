@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "moon_guardian",
+  "name": "Moon Guardian",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "COSMIC_FLOAT",
+  "special_action_name": "Lunar Crescent",
+  "quote": "By moonlight, every desktop bug stays cleanly resolved.",
+  "bio": "Silver crystal guardian floating at 12fps with celestial ribbon twirls and crescent leaps.",
+  "theme": {
+    "name": "Moon Guardian Theme",
+    "bg_color": "#FEF3C7",
+    "accent_color": "#FDE68A",
+    "text_color": "#92400E"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "cosmic_float"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "rubber_pirate",
+  "name": "Rubber Pirate",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Adventures",
+  "default_archetype": "HYPERACTIVE",
+  "special_action_name": "Feast Boost",
+  "quote": "Adventure time! Full stamina ahead!",
+  "bio": "Joyful rubber pirate captain who stretches, climbs, and laughs across your screen.",
+  "theme": {
+    "name": "Rubber Pirate Theme",
+    "bg_color": "#FEF3C7",
+    "accent_color": "#FDE68A",
+    "text_color": "#78350F"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "hyperactive"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "key_wanderer",
+  "name": "Key Wanderer",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Cosmic & Mythic",
+  "default_archetype": "COSMIC_FLOAT",
+  "special_action_name": "Starlight Key Spark",
+  "quote": "My friends are my strength!",
+  "bio": "Buoyant starlight key wielder leaping across window horizons with starlight sparks.",
+  "theme": {
+    "name": "Key Wanderer Theme",
+    "bg_color": "#E0F2FE",
+    "accent_color": "#BAE6FD",
+    "text_color": "#075985"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "cosmic_float"
+  ]
+}

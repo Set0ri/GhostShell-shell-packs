@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "masked_tactician",
+  "name": "Masked Tactician",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Absolute Command",
+  "quote": "Checkmate. The workspace moves according to plan.",
+  "bio": "Masked strategic mastermind orchestrating multi-window chess moves.",
+  "theme": {
+    "name": "Masked Tactician Theme",
+    "bg_color": "#18181B",
+    "accent_color": "#9333EA",
+    "text_color": "#F5F3FF"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

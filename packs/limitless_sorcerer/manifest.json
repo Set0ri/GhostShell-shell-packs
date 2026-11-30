@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "limitless_sorcerer",
+  "name": "Limitless Sorcerer",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Void Singularity",
+  "quote": "Don't worry, precision comes effortlessly!",
+  "bio": "Limitless sorcerer operating with effortless confidence and supreme clarity.",
+  "theme": {
+    "name": "Limitless Sorcerer Theme",
+    "bg_color": "#EDE9FE",
+    "accent_color": "#DDD6FE",
+    "text_color": "#4C1D95"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

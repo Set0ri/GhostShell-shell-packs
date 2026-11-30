@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "steam_bruiser",
+  "name": "Steam Bruiser",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Adventures",
+  "default_archetype": "DYNAMIC_RUSHER",
+  "special_action_name": "Spring-Armored Bounce",
+  "quote": "Expanding power with armored bounce dynamics!",
+  "bio": "Heavyweight 24fps brawler shifting into colossal forms with spring recoil.",
+  "theme": {
+    "name": "Steam Bruiser Theme",
+    "bg_color": "#FEF2F2",
+    "accent_color": "#EF4444",
+    "text_color": "#991B1B"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "dynamic_rusher"
+  ]
+}

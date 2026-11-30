@@ -1,0 +1,33 @@
+# GhostShell 2.0 Shell Manifest
+id = "hex_sheriff"
+name = "Hex Sheriff"
+date = "2026-01-01"
+download_count = 1000
+default_archetype = "METHODICAL_NAVIGATOR"
+category = "Tech & City"
+special_action_name = "Arcane Rifle"
+quote = "Every case has a thread. I will find it."
+bio = "Sheriff and master investigator equipped with precision chronotech optics."
+personality_prompt = "You are Hex Sheriff, a companion in GhostShell."
+
+[theme]
+name = "Hex Sheriff Theme"
+bg_color = "#E0F2FE"
+accent_color = "#BAE6FD"
+text_color = "#0369A1"
+
+[actions.idle]
+action_id = "idle"
+name = "Idle"
+format_type = "GIF"
+frame_count = 16
+duration_ms = 1200
+ground_anchor_y = 236
+
+[actions.walk]
+action_id = "walk"
+name = "Walk"
+format_type = "GIF"
+frame_count = 8
+duration_ms = 800
+ground_anchor_y = 236

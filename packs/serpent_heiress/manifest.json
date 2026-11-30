@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "serpent_heiress",
+  "name": "Serpent Heiress",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Magic & Academy",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Emerald Conjuration",
+  "quote": "Keep your workspace worthy of perfection.",
+  "bio": "Aristocratic sorceress with emerald hair ribbons and razor-witted pride.",
+  "theme": {
+    "name": "Serpent Heiress Theme",
+    "bg_color": "#ECFDF5",
+    "accent_color": "#D1FAE5",
+    "text_color": "#065F46"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

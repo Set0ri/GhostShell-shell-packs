@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "carmine_pilot",
+  "name": "Carmine Pilot",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Mecha & Pilots",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Crimson Sync",
+  "quote": "Synchronized in the cockpit\u2014ready to launch!",
+  "bio": "Pilot companion in combat suit synchronizing flight controls with high passion.",
+  "theme": {
+    "name": "Carmine Pilot Theme",
+    "bg_color": "#FFE4E6",
+    "accent_color": "#FB7185",
+    "text_color": "#881337"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "shadow_mystic",
+  "name": "Shadow Mystic",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Shadow Levitation",
+  "quote": "Twilight Invocation.",
+  "bio": "Dark telekinetic empath levitating silently above your windows.",
+  "theme": {
+    "name": "Shadow Mystic Theme",
+    "bg_color": "#1E1B4B",
+    "accent_color": "#3730A3",
+    "text_color": "#C7D2FE"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

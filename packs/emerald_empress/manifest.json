@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "emerald_empress",
+  "name": "Emerald Empress",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Sovereign Decree",
+  "quote": "An immortal presence guiding your screen.",
+  "bio": "Immortal green-haired sovereign observing your desktop with calm, knowing poise.",
+  "theme": {
+    "name": "Emerald Empress Theme",
+    "bg_color": "#ECFDF5",
+    "accent_color": "#A7F3D0",
+    "text_color": "#065F46"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "prism_netrunner",
+  "name": "Prism Netrunner",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Cyber & SciFi",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Neural Fiber Hack",
+  "quote": "Looking past the neon skyline to the moon.",
+  "bio": "Netrunner specialist with pastel prism hair diving through desktop data streams.",
+  "theme": {
+    "name": "Prism Netrunner Theme",
+    "bg_color": "#F5F3FF",
+    "accent_color": "#DDD6FE",
+    "text_color": "#5B21B6"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

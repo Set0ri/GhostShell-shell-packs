@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "gilded_stateswoman",
+  "name": "Gilded Stateswoman",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Tech & City",
+  "default_archetype": "METHODICAL_NAVIGATOR",
+  "special_action_name": "Golden Aegis",
+  "quote": "We are the architects of our own destiny.",
+  "bio": "Diplomatic councilor adorned with golden filigree and visionary wisdom.",
+  "theme": {
+    "name": "Gilded Stateswoman Theme",
+    "bg_color": "#FEF3C7",
+    "accent_color": "#FDE68A",
+    "text_color": "#78350F"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "methodical_navigator"
+  ]
+}

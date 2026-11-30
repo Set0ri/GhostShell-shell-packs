@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "crimson_ace",
+  "name": "Crimson Ace",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "DYNAMIC_RUSHER",
+  "special_action_name": "Radiant Surge",
+  "quote": "High-mobility tactical maneuvering online!",
+  "bio": "Fierce crimson pilot who charges across the desktop with blazing speed.",
+  "theme": {
+    "name": "Crimson Ace Theme",
+    "bg_color": "#FEF2F2",
+    "accent_color": "#FECACA",
+    "text_color": "#991B1B"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "dynamic_rusher"
+  ]
+}

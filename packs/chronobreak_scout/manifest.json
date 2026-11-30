@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "chronobreak_scout",
+  "name": "Chronobreak Scout",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Tech & City",
+  "default_archetype": "DYNAMIC_RUSHER",
+  "special_action_name": "Time Rewind",
+  "quote": "It's not about how much time you have\u2014it's how you use it!",
+  "bio": "Inventive street scout manipulating time and zipping on a hoverboard.",
+  "theme": {
+    "name": "Chronobreak Scout Theme",
+    "bg_color": "#ECFDF5",
+    "accent_color": "#D1FAE5",
+    "text_color": "#065F46"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "dynamic_rusher"
+  ]
+}

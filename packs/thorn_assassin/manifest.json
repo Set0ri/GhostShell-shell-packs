@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "thorn_assassin",
+  "name": "Thorn Assassin",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Thorn Stiletto",
+  "quote": "Pardon me\u2014ensuring pristine security for your screen.",
+  "bio": "Graceful rose assassin balancing razor-sharp poise with endearing gentleness.",
+  "theme": {
+    "name": "Thorn Assassin Theme",
+    "bg_color": "#1C1917",
+    "accent_color": "#E11D48",
+    "text_color": "#F8FAFC"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

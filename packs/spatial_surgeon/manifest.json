@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "spatial_surgeon",
+  "name": "Spatial Surgeon",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Tech & Tactical",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Spatial Swap",
+  "quote": "Zone active. Relocating your distractions cleanly.",
+  "bio": "Cool, calculating tactical surgeon with dry wit and spatial boundary control.",
+  "theme": {
+    "name": "Spatial Surgeon Theme",
+    "bg_color": "#E0F2FE",
+    "accent_color": "#BAE6FD",
+    "text_color": "#0369A1"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

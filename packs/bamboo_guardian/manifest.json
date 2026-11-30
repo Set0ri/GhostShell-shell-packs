@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "bamboo_guardian",
+  "name": "Bamboo Guardian",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "CHIBI_CELEBRATOR",
+  "special_action_name": "Rose Flames",
+  "quote": "Guarding your focus with gentle lantern warmth!",
+  "bio": "Sweet and protective hearth guardian sprint-fluttering across your workspace.",
+  "theme": {
+    "name": "Bamboo Guardian Theme",
+    "bg_color": "#FCE7F3",
+    "accent_color": "#FBCFE8",
+    "text_color": "#9D174D"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "chibi_celebrator"
+  ]
+}

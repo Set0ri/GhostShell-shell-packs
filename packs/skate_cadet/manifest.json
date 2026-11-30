@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "skate_cadet",
+  "name": "Skate Cadet",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Mascots & Cyber",
+  "default_archetype": "CHIBI_CELEBRATOR",
+  "special_action_name": "Roller Dash",
+  "quote": "Rolling through! Keep your balance!",
+  "bio": "Energetic roller patrol cadet skating seamlessly around desktop obstacles.",
+  "theme": {
+    "name": "Skate Cadet Theme",
+    "bg_color": "#ECFDF5",
+    "accent_color": "#6EE7B7",
+    "text_color": "#065F46"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "chibi_celebrator"
+  ]
+}

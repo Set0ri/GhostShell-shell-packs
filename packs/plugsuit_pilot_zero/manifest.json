@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "plugsuit_pilot_zero",
+  "name": "Plugsuit Pilot Zero",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Mecha & Pilots",
+  "default_archetype": "STOIC_WANDERER",
+  "special_action_name": "Unit Zero Sync",
+  "quote": "If I am ordered to protect your focus... I will.",
+  "bio": "Quiet, contemplative pilot casting hexagonal prism wards.",
+  "theme": {
+    "name": "Plugsuit Pilot Zero Theme",
+    "bg_color": "#F0F9FF",
+    "accent_color": "#7DD3FC",
+    "text_color": "#075985"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "stoic_wanderer"
+  ]
+}

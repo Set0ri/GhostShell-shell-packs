@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "hex_sheriff",
+  "name": "Hex Sheriff",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Tech & City",
+  "default_archetype": "METHODICAL_NAVIGATOR",
+  "special_action_name": "Arcane Rifle",
+  "quote": "Every case has a thread. I will find it.",
+  "bio": "Sheriff and master investigator equipped with precision chronotech optics.",
+  "theme": {
+    "name": "Hex Sheriff Theme",
+    "bg_color": "#E0F2FE",
+    "accent_color": "#BAE6FD",
+    "text_color": "#0369A1"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "methodical_navigator"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "ocean_paladin",
+  "name": "Ocean Paladin",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Legends & Knights",
+  "default_archetype": "STOIC_WANDERER",
+  "special_action_name": "Ocean Current",
+  "quote": "Keep your heart steady like the ocean tides.",
+  "bio": "Honorable knight of the deep sea with unshakable wisdom and martial mastery.",
+  "theme": {
+    "name": "Ocean Paladin Theme",
+    "bg_color": "#E0F2FE",
+    "accent_color": "#BAE6FD",
+    "text_color": "#075985"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "stoic_wanderer"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "sun_liberator",
+  "name": "Sun Liberator",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Cosmic & Mythic",
+  "default_archetype": "COSMIC_FLOAT",
+  "special_action_name": "Sunfire Rhythm",
+  "quote": "Ahahahaha! Dancing freely with cartoon physics!",
+  "bio": "Radiant sun spirit wreathed in white clouds, laughing freely with cartoon physics.",
+  "theme": {
+    "name": "Sun Liberator Theme",
+    "bg_color": "#F5F3FF",
+    "accent_color": "#C084FC",
+    "text_color": "#5B21B6"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "cosmic_float"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "carmine_sweetheart",
+  "name": "Carmine Sweetheart",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Anime Legends",
+  "default_archetype": "ALOOF_CONFIDENT",
+  "special_action_name": "Honey Kiss",
+  "quote": "Partner! Let's make today sweet!",
+  "bio": "Teasing crimson-horned sweetheart enjoying sweet honey toast.",
+  "theme": {
+    "name": "Carmine Sweetheart Theme",
+    "bg_color": "#FFE4E6",
+    "accent_color": "#FECDD3",
+    "text_color": "#881337"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "aloof_confident"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "vocal_cyber_idol",
+  "name": "Vocal Cyber Idol",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Chibi & Idol",
+  "default_archetype": "CHIBI_CELEBRATOR",
+  "special_action_name": "Holo Rhythm",
+  "quote": "Singing your code into harmony!",
+  "bio": "Iconic teal twintail synthesizer idol dancing to subpixel 24fps rhythms.",
+  "theme": {
+    "name": "Vocal Cyber Idol Theme",
+    "bg_color": "#E0F2FE",
+    "accent_color": "#BAE6FD",
+    "text_color": "#0891B2"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "chibi_celebrator"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "impact_brawler",
+  "name": "Impact Brawler",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Tech & City",
+  "default_archetype": "DYNAMIC_RUSHER",
+  "special_action_name": "Pneumatic Shockwave",
+  "quote": "Punch first. Ask questions while punching!",
+  "bio": "Fearless enforcer with pneumatic heavy gauntlets breaking through blockers.",
+  "theme": {
+    "name": "Impact Brawler Theme",
+    "bg_color": "#FEE2E2",
+    "accent_color": "#FECACA",
+    "text_color": "#991B1B"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "dynamic_rusher"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "weather_navigator",
+  "name": "Weather Navigator",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Adventures",
+  "default_archetype": "METHODICAL_NAVIGATOR",
+  "special_action_name": "Storm Staff Tempo",
+  "quote": "Clear skies ahead! Keep those charts balanced!",
+  "bio": "Genius navigator manipulating desktop weather fronts with razor-sharp charts.",
+  "theme": {
+    "name": "Weather Navigator Theme",
+    "bg_color": "#FFEDD5",
+    "accent_color": "#FED7AA",
+    "text_color": "#7C2D12"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "methodical_navigator"
+  ]
+}

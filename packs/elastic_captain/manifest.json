@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "elastic_captain",
+  "name": "Elastic Captain",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Adventures",
+  "default_archetype": "HYPERACTIVE",
+  "special_action_name": "Elastic Sling",
+  "quote": "Watch these buttery 24fps elastic slingshots!",
+  "bio": "Fluid 24fps captain with expressive bounce physics and heroic spirit.",
+  "theme": {
+    "name": "Elastic Captain Theme",
+    "bg_color": "#FEF2F2",
+    "accent_color": "#EF4444",
+    "text_color": "#991B1B"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "hyperactive"
+  ]
+}

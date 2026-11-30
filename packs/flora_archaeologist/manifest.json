@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "flora_archaeologist",
+  "name": "Flora Archaeologist",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Adventures",
+  "default_archetype": "METHODICAL_NAVIGATOR",
+  "special_action_name": "Petal Storm",
+  "quote": "History whispers its secrets to those who listen.",
+  "bio": "Scholarly archaeologist sprouting blossoming floral hands to catch loose windows.",
+  "theme": {
+    "name": "Flora Archaeologist Theme",
+    "bg_color": "#EDE9FE",
+    "accent_color": "#DDD6FE",
+    "text_color": "#4C1D95"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "methodical_navigator"
+  ]
+}

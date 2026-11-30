@@ -1,0 +1,476 @@
+{
+  "schema": "universal_animation_pipeline_v3.2",
+  "slug": "kuro_okami_12fps",
+  "display_name": "Kuro-Okami (Eclipse Sun Wolf)",
+  "fps_timeline": 24,
+  "cadence": "24fps_on2s_v8_8f",
+  "default_variant": "set_b_refined_motion",
+  "head_top_ratio": 0.195,
+  "actions": {
+    "idle": {
+      "strip": "sheets/idle_strip.png",
+      "gif": "idle.gif",
+      "frames": 8,
+      "durations_ms": [
+        170,
+        120,
+        130,
+        160,
+        90,
+        120,
+        130,
+        160
+      ]
+    },
+    "walk": {
+      "strip": "sheets/walk_strip.png",
+      "gif": "walk.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "run": {
+      "strip": "sheets/run_strip.png",
+      "gif": "run.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "dash": {
+      "strip": "sheets/dash_strip.png",
+      "gif": "dash.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        120,
+        130
+      ]
+    },
+    "sit": {
+      "strip": "sheets/sit_strip.png",
+      "gif": "sit.gif",
+      "frames": 8,
+      "durations_ms": [
+        170,
+        120,
+        130,
+        120,
+        130,
+        120,
+        130,
+        160
+      ]
+    },
+    "meat": {
+      "strip": "sheets/meat_strip.png",
+      "gif": "meat.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        130,
+        120,
+        130,
+        120,
+        170
+      ]
+    },
+    "meat_feast": {
+      "strip": "sheets/meat_feast_strip.png",
+      "gif": "meat_feast.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        130,
+        120,
+        130,
+        120,
+        170
+      ]
+    },
+    "sleep": {
+      "strip": "sheets/sleep_strip.png",
+      "gif": "sleep.gif",
+      "frames": 8,
+      "durations_ms": [
+        170,
+        120,
+        130,
+        160,
+        170,
+        130,
+        120,
+        170
+      ]
+    },
+    "jump": {
+      "strip": "sheets/jump_strip.png",
+      "gif": "jump.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        130,
+        80,
+        80,
+        80,
+        130
+      ]
+    },
+    "fall": {
+      "strip": "sheets/fall_strip.png",
+      "gif": "fall.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "landing": {
+      "strip": "sheets/landing_strip.png",
+      "gif": "landing.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        120,
+        90,
+        80,
+        120,
+        130,
+        170
+      ]
+    },
+    "climb": {
+      "strip": "sheets/climb_strip.png",
+      "gif": "climb.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "crawl": {
+      "strip": "sheets/crawl_strip.png",
+      "gif": "crawl.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "ceiling": {
+      "strip": "sheets/ceiling_strip.png",
+      "gif": "ceiling.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "peek": {
+      "strip": "sheets/peek_strip.png",
+      "gif": "peek.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        120,
+        130,
+        120,
+        90,
+        120,
+        170
+      ]
+    },
+    "dragged": {
+      "strip": "sheets/dragged_strip.png",
+      "gif": "dragged.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        130,
+        120,
+        80,
+        90,
+        120
+      ]
+    },
+    "balloon": {
+      "strip": "sheets/balloon_strip.png",
+      "gif": "balloon.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        130,
+        130,
+        120,
+        120,
+        130,
+        130,
+        120
+      ]
+    },
+    "cheer": {
+      "strip": "sheets/cheer_strip.png",
+      "gif": "cheer.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        120,
+        90,
+        80,
+        80,
+        130,
+        120
+      ]
+    },
+    "blush": {
+      "strip": "sheets/blush_strip.png",
+      "gif": "blush.gif",
+      "frames": 8,
+      "durations_ms": [
+        170,
+        120,
+        130,
+        120,
+        130,
+        120,
+        130,
+        160
+      ]
+    },
+    "star_eyes": {
+      "strip": "sheets/star_eyes_strip.png",
+      "gif": "star_eyes.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        130,
+        80,
+        120,
+        130,
+        130
+      ]
+    },
+    "special": {
+      "strip": "sheets/special_strip.png",
+      "gif": "special.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        170,
+        160,
+        130,
+        130,
+        120
+      ]
+    },
+    "eclipse_howl_awakening": {
+      "strip": "sheets/eclipse_howl_awakening_strip.png",
+      "gif": "eclipse_howl_awakening.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        170,
+        160,
+        130,
+        130,
+        120
+      ]
+    },
+    "celestial_brush_slash": {
+      "strip": "sheets/celestial_brush_slash_strip.png",
+      "gif": "celestial_brush_slash.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        80,
+        130,
+        80,
+        120,
+        130,
+        130
+      ]
+    },
+    "divine_reflector_flare": {
+      "strip": "sheets/divine_reflector_flare_strip.png",
+      "gif": "divine_reflector_flare.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        120,
+        130,
+        120,
+        130,
+        120,
+        170
+      ]
+    },
+    "sumi_ink_tail_whirl": {
+      "strip": "sheets/sumi_ink_tail_whirl_strip.png",
+      "gif": "sumi_ink_tail_whirl.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        120,
+        130
+      ]
+    },
+    "cherry_blossom_bloom": {
+      "strip": "sheets/cherry_blossom_bloom_strip.png",
+      "gif": "cherry_blossom_bloom.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "shadow_sun_sprint_mirage": {
+      "strip": "sheets/shadow_sun_sprint_mirage_strip.png",
+      "gif": "shadow_sun_sprint_mirage.gif",
+      "frames": 8,
+      "durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80,
+        80,
+        90
+      ]
+    },
+    "playful_wolf_bow_wag": {
+      "strip": "sheets/playful_wolf_bow_wag_strip.png",
+      "gif": "playful_wolf_bow_wag.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        130,
+        130,
+        80,
+        120,
+        90,
+        120,
+        130
+      ]
+    },
+    "ear_perk_curious_tilt": {
+      "strip": "sheets/ear_perk_curious_tilt_strip.png",
+      "gif": "ear_perk_curious_tilt.gif",
+      "frames": 8,
+      "durations_ms": [
+        170,
+        120,
+        130,
+        120,
+        130,
+        120,
+        130,
+        160
+      ]
+    },
+    "paw_shake_salute": {
+      "strip": "sheets/paw_shake_salute_strip.png",
+      "gif": "paw_shake_salute.gif",
+      "frames": 8,
+      "durations_ms": [
+        120,
+        90,
+        120,
+        130,
+        80,
+        130,
+        120,
+        130
+      ]
+    },
+    "groom_paw_lick": {
+      "strip": "sheets/groom_paw_lick_strip.png",
+      "gif": "groom_paw_lick.gif",
+      "frames": 8,
+      "durations_ms": [
+        170,
+        120,
+        130,
+        120,
+        130,
+        120,
+        130,
+        160
+      ]
+    }
+  }
+}

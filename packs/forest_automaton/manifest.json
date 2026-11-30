@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pack": "local_imported",
+  "slug": "forest_automaton",
+  "name": "Forest Automaton",
+  "author": "Local Migration",
+  "license": "Custom / Local BYO",
+  "date": "2026-01-01",
+  "category": "Mascots & Cyber",
+  "default_archetype": "TIMID_CURIOUS",
+  "special_action_name": "Nature Turntable",
+  "quote": "Ambient frequencies tuned to this desktop habitat.",
+  "bio": "Gentle brass-and-moss robot communicating with soft nature chimes.",
+  "theme": {
+    "name": "Forest Automaton Theme",
+    "bg_color": "#DCFCE7",
+    "accent_color": "#BBF7D0",
+    "text_color": "#14532D"
+  },
+  "role_tags": [
+    "imported",
+    "local",
+    "timid_curious"
+  ]
+}
