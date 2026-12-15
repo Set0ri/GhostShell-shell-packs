@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "count": 46,
-  "repository": "https://github.com/Set0ri/Shelldex",
+  "count": 68,
+  "repository": "https://github.com/Set0ri/GhostShell-shell-packs",
   "shells": [
     {
       "slug": "automata_blade",
@@ -22,7 +22,12 @@
       "zipFile": "zips/automata_blade.zip",
       "sha256": "53bd0eb7f050f0d094b65502edf13f7bd4650ec6d8d865954e270b2c1b4697a6",
       "sizeBytes": 43565753,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/automata_blade.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/automata_blade.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 33,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "bamboo_guardian",
@@ -43,7 +48,12 @@
       "zipFile": "zips/bamboo_guardian.zip",
       "sha256": "d3b6567c41b2314ba42581f4fe4a10a3bdef0e1b32ce0420feb413c6939011ae",
       "sizeBytes": 8229368,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/bamboo_guardian.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/bamboo_guardian.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 12,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "candy_reindeer",
@@ -64,7 +74,12 @@
       "zipFile": "zips/candy_reindeer.zip",
       "sha256": "10a76e4a74f2c214889c33d0cacfb9a5908ea2f698d37d6d755e98d47e880aea",
       "sizeBytes": 2340397,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/candy_reindeer.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/candy_reindeer.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "carmine_pilot",
@@ -85,7 +100,12 @@
       "zipFile": "zips/carmine_pilot.zip",
       "sha256": "9e52614b566645e831e9482f8a3ea8b13ebbc9a83c90cd12a4a4e4b2363be6e0",
       "sizeBytes": 16278947,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/carmine_pilot.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/carmine_pilot.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 31,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "chronobreak_scout",
@@ -106,7 +126,12 @@
       "zipFile": "zips/chronobreak_scout.zip",
       "sha256": "771c2a02d5d456f1f0ba89c8e0b1a4e7e5091ec91664bd24f4387f07bea0fccf",
       "sizeBytes": 1146687,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/chronobreak_scout.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/chronobreak_scout.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 16,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "cola_cyborg",
@@ -127,7 +152,12 @@
       "zipFile": "zips/cola_cyborg.zip",
       "sha256": "b96227e5c813969d993b92d0dd9365a3c8afcef3f6f63864ce1d79b000f5d6cb",
       "sizeBytes": 1813288,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/cola_cyborg.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/cola_cyborg.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "cozy_hoodie_chibi",
@@ -148,7 +178,12 @@
       "zipFile": "zips/cozy_hoodie_chibi.zip",
       "sha256": "523c22457d7f6a302225600af83ba695639454cda2fe5b42b685dcac753710fc",
       "sizeBytes": 4483222,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/cozy_hoodie_chibi.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/cozy_hoodie_chibi.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 38,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "crimson_ace",
@@ -169,7 +204,12 @@
       "zipFile": "zips/crimson_ace.zip",
       "sha256": "52e170da5fde09001cec44346451baa7022952b8aeeb7352f03666c859a91e26",
       "sizeBytes": 37876583,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/crimson_ace.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/crimson_ace.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 36,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "elastic_captain",
@@ -190,7 +230,12 @@
       "zipFile": "zips/elastic_captain.zip",
       "sha256": "37f6eb91fb54c600552f215cfb8b840d4bc20dcb104dfaf27d95a87c0988bc59",
       "sizeBytes": 31423983,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/elastic_captain.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/elastic_captain.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 29,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "elemental_champion",
@@ -211,7 +256,12 @@
       "zipFile": "zips/elemental_champion.zip",
       "sha256": "ba2c8087d591d7b8d3fcb0054f862e6d7e1f49a634cc78bef8005763e8a2221f",
       "sizeBytes": 24314037,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/elemental_champion.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/elemental_champion.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 30,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "emerald_empress",
@@ -232,7 +282,12 @@
       "zipFile": "zips/emerald_empress.zip",
       "sha256": "445a3473044144c56c7f4d96d69ac5ee1603818440d0d196c769d9d3e66e5787",
       "sizeBytes": 42100424,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/emerald_empress.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/emerald_empress.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 36,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "flame_chef",
@@ -253,7 +308,12 @@
       "zipFile": "zips/flame_chef.zip",
       "sha256": "efdc5856a8531e71aa2f4b915887fb17fe1f6db21d720e895dd20a14bc193a61",
       "sizeBytes": 1626114,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/flame_chef.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/flame_chef.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "flash_goddess",
@@ -274,7 +334,12 @@
       "zipFile": "zips/flash_goddess.zip",
       "sha256": "f7580e7a59d4a56c0411d6caa380ed94374918b0fc83cdc5e9c2d6d0e7f557f9",
       "sizeBytes": 27058495,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/flash_goddess.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/flash_goddess.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 31,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "flora_archaeologist",
@@ -295,7 +360,12 @@
       "zipFile": "zips/flora_archaeologist.zip",
       "sha256": "357dedea544c018b96974e8997e79adc511647dd0818ea81d5441498499e5654",
       "sizeBytes": 1628181,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/flora_archaeologist.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/flora_archaeologist.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "forest_automaton",
@@ -316,7 +386,12 @@
       "zipFile": "zips/forest_automaton.zip",
       "sha256": "992184206903e0bca3d28122695dbbf4e759d08f18d166e46856cbcb2f4899b8",
       "sizeBytes": 1326482,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/forest_automaton.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/forest_automaton.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 8,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "gilded_stateswoman",
@@ -337,7 +412,12 @@
       "zipFile": "zips/gilded_stateswoman.zip",
       "sha256": "e27de8b8856105fe40fd2a950343efa0ba20bf6ab36e7698dff60e5d82ddfeb7",
       "sizeBytes": 7560481,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/gilded_stateswoman.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/gilded_stateswoman.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 15,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "hex_sheriff",
@@ -358,7 +438,12 @@
       "zipFile": "zips/hex_sheriff.zip",
       "sha256": "ce8a72018884b69a0cd624072be705444e2d787925f9c62bacd7e240d1a7624e",
       "sizeBytes": 6311794,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/hex_sheriff.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/hex_sheriff.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 15,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "horned_darling",
@@ -379,7 +464,12 @@
       "zipFile": "zips/horned_darling.zip",
       "sha256": "8eef7cff19a22e0a76a3cdc027e0437039a6ff7c278db38f74f0d80bc03ff039",
       "sizeBytes": 1401846,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/horned_darling.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/horned_darling.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 8,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "impact_brawler",
@@ -400,7 +490,12 @@
       "zipFile": "zips/impact_brawler.zip",
       "sha256": "e6829abb8bae231472354d425750493ad9e9b3c9661bff9591072d931a8ec427",
       "sizeBytes": 4332333,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/impact_brawler.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/impact_brawler.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 15,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "lavender_fist",
@@ -421,7 +516,12 @@
       "zipFile": "zips/lavender_fist.zip",
       "sha256": "878dd340e3ce017a6e53d1798396ecc6766e4499757a755879d69d660f5ede20",
       "sizeBytes": 2039453,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/lavender_fist.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/lavender_fist.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 23,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "limitless_sorcerer",
@@ -442,7 +542,12 @@
       "zipFile": "zips/limitless_sorcerer.zip",
       "sha256": "884dfab36c10d7433344005c00c558bb28a289670d67c62bf462a86b93af1ed9",
       "sizeBytes": 1131544,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/limitless_sorcerer.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/limitless_sorcerer.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 8,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "loose_cannon",
@@ -463,7 +568,12 @@
       "zipFile": "zips/loose_cannon.zip",
       "sha256": "548d0f7c8e64847af4eda9b2229f85521dc40dc678e8f794668ca0034f2aead9",
       "sizeBytes": 7426102,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/loose_cannon.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/loose_cannon.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 17,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "lunar_lounger",
@@ -484,7 +594,12 @@
       "zipFile": "zips/lunar_lounger.zip",
       "sha256": "54ebca8abcec27593dcd7ec79555f8da2a621c308c48bcb57fa7d6c7bd79facc",
       "sizeBytes": 65713999,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/lunar_lounger.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/lunar_lounger.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 64,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "masked_tactician",
@@ -505,7 +620,12 @@
       "zipFile": "zips/masked_tactician.zip",
       "sha256": "36cd341162cc044eb4eceba35b223f72680424cdaa7f0154e1bd9572e1187531",
       "sizeBytes": 44389849,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/masked_tactician.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/masked_tactician.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 36,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "moon_guardian",
@@ -526,7 +646,12 @@
       "zipFile": "zips/moon_guardian.zip",
       "sha256": "db4822bb74f51ff02d36d75a86dc1cec18491ba6696f57366926c4d8ebf9587a",
       "sizeBytes": 2656718,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/moon_guardian.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/moon_guardian.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 7,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "ocean_paladin",
@@ -547,7 +672,12 @@
       "zipFile": "zips/ocean_paladin.zip",
       "sha256": "9a70d5a5617223eb34ccce56dab808dec6197ef4ca282294b62dbb0db5741e69",
       "sizeBytes": 2151753,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/ocean_paladin.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/ocean_paladin.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "plugsuit_pilot_zero",
@@ -568,7 +698,12 @@
       "zipFile": "zips/plugsuit_pilot_zero.zip",
       "sha256": "e73cae6d19f410e080216331554e3a22a35b713b16c145df94ac0d01ae30e9e5",
       "sizeBytes": 28902911,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/plugsuit_pilot_zero.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/plugsuit_pilot_zero.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 29,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "prism_netrunner",
@@ -589,7 +724,12 @@
       "zipFile": "zips/prism_netrunner.zip",
       "sha256": "bc0f58d0a4d75fb6461ea7f35070fdcd00ec3a4de5f150074483c4490197ae1a",
       "sizeBytes": 27777709,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/prism_netrunner.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/prism_netrunner.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 31,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "rubber_pirate",
@@ -610,7 +750,12 @@
       "zipFile": "zips/rubber_pirate.zip",
       "sha256": "a52f8ece3010a3073aeb1db29247858318e95a35f0d711d8353bb000ebadef79",
       "sizeBytes": 6266546,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/rubber_pirate.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/rubber_pirate.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 19,
+      "status": "Approved",
+      "starter": true
     },
     {
       "slug": "ruby_idol",
@@ -631,7 +776,12 @@
       "zipFile": "zips/ruby_idol.zip",
       "sha256": "d9c282a2f9bb2c5183acbdbea12f6559db39922fba833dbc3be61167362726ae",
       "sizeBytes": 1236319,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/ruby_idol.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/ruby_idol.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 8,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "scarlet_duelist",
@@ -652,7 +802,12 @@
       "zipFile": "zips/scarlet_duelist.zip",
       "sha256": "9d084f1244a2fa528213da245e3a2f429b2b07b4f831af85331a4052b10210ab",
       "sizeBytes": 14607905,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/scarlet_duelist.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/scarlet_duelist.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 36,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "serpent_duelist",
@@ -673,7 +828,12 @@
       "zipFile": "zips/serpent_duelist.zip",
       "sha256": "0dbb8dbdb3c76afd5707a1f8f4029eb690828c6592e2ccf5f6df14e727e3c8b5",
       "sizeBytes": 42894381,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/serpent_duelist.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/serpent_duelist.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 46,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "serpent_heiress",
@@ -694,7 +854,12 @@
       "zipFile": "zips/serpent_heiress.zip",
       "sha256": "42e3bf08cd11be9f39e60d54c9544d8f9ed6e504edb571cc5f046eef27f36815",
       "sizeBytes": 15781795,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/serpent_heiress.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/serpent_heiress.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 36,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "shadow_mystic",
@@ -715,7 +880,12 @@
       "zipFile": "zips/shadow_mystic.zip",
       "sha256": "297592951b34ec78e1b72654fae160d736bc6304d70baad70ed78f027e502658",
       "sizeBytes": 30770455,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/shadow_mystic.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/shadow_mystic.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 31,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "shadow_wolf",
@@ -736,7 +906,12 @@
       "zipFile": "zips/shadow_wolf.zip",
       "sha256": "a1888cf7f0fca9901758ac909e9f091986ab6d1b6b9b5479e11fee85e447eede",
       "sizeBytes": 17512367,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/shadow_wolf.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/shadow_wolf.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 31,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "skate_cadet",
@@ -757,7 +932,12 @@
       "zipFile": "zips/skate_cadet.zip",
       "sha256": "b75fd2fceec18720cbfb7948f3941a2eb5bc5ce09491f83bae3401a77aef8640",
       "sizeBytes": 1153429,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/skate_cadet.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/skate_cadet.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 8,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "slingshot_inventor",
@@ -778,7 +958,12 @@
       "zipFile": "zips/slingshot_inventor.zip",
       "sha256": "5f4e017a27e05aaef842c6011edfe58fb1ffebfc1aaed1ab2d00dff621fef938",
       "sizeBytes": 1963202,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/slingshot_inventor.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/slingshot_inventor.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "soul_bard",
@@ -799,7 +984,12 @@
       "zipFile": "zips/soul_bard.zip",
       "sha256": "473cfc77523e38df9ae7cd2f455c0788bee2dce2aa12a9da0a4c070cdc2f2680",
       "sizeBytes": 1314014,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/soul_bard.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/soul_bard.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "spatial_surgeon",
@@ -820,7 +1010,12 @@
       "zipFile": "zips/spatial_surgeon.zip",
       "sha256": "8067a06b59c8106359748a55ac68b3120983933e378a01a6bc3f57d8f09a7b8c",
       "sizeBytes": 6056934,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/spatial_surgeon.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/spatial_surgeon.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 12,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "steam_brawler",
@@ -841,7 +1036,12 @@
       "zipFile": "zips/steam_brawler.zip",
       "sha256": "f8e0f58fdda9d781f632c970d68c68a4546fcfe508196eebb1b50cabf89aeac4",
       "sizeBytes": 16404122,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/steam_brawler.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/steam_brawler.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 44,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "steam_bruiser",
@@ -862,7 +1062,12 @@
       "zipFile": "zips/steam_bruiser.zip",
       "sha256": "ef0c27729680d112546c0655faf34745a7daac2882a1f3aa9ebce1bd51767219",
       "sizeBytes": 16404160,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/steam_bruiser.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/steam_bruiser.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 44,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "sun_liberator",
@@ -883,7 +1088,12 @@
       "zipFile": "zips/sun_liberator.zip",
       "sha256": "569466bae1dc99878a013ea06e11ebe7413d83de284ae7628bdce82ef8081b61",
       "sizeBytes": 39889697,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/sun_liberator.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/sun_liberator.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 29,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "thorn_assassin",
@@ -904,7 +1114,12 @@
       "zipFile": "zips/thorn_assassin.zip",
       "sha256": "dfdde77c1b5aa632081993b24a863730ab48d87ca5bb1e093fb4a174098a5dc7",
       "sizeBytes": 28615671,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/thorn_assassin.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/thorn_assassin.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 31,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "triple_blade_wanderer",
@@ -925,7 +1140,12 @@
       "zipFile": "zips/triple_blade_wanderer.zip",
       "sha256": "ccfc55b773d251dd4f6175c7519fd389676408672622a5608e523c54ba6318ee",
       "sizeBytes": 1464310,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/triple_blade_wanderer.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/triple_blade_wanderer.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 19,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "vocal_cyber_idol",
@@ -946,7 +1166,12 @@
       "zipFile": "zips/vocal_cyber_idol.zip",
       "sha256": "197027bd1ef116054792820209aeecc37fdc3f6f67f8b58835296f11e35e0a2b",
       "sizeBytes": 15930472,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/vocal_cyber_idol.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/vocal_cyber_idol.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 42,
+      "status": "Needs work",
+      "starter": false
     },
     {
       "slug": "weather_navigator",
@@ -967,7 +1192,562 @@
       "zipFile": "zips/weather_navigator.zip",
       "sha256": "851da6affb4862e33b748d79105f9f74a8c89251dd886647a54ededdc062161e",
       "sizeBytes": 1599362,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/weather_navigator.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/weather_navigator.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 18,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "antigravity_3x",
+      "id": "antigravity_3x_shimeji",
+      "name": "Antigravity · Starfall",
+      "shortName": "Antigravity",
+      "category": "Originals",
+      "archetype": "CHIBI_CELEBRATOR",
+      "specialActionName": "Planetarium",
+      "bio": "",
+      "quote": "",
+      "palette": {
+        "bg": "#ecf6ff",
+        "accent": "#aecbea",
+        "text": "#433154"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "CC-BY-4.0",
+      "zipFile": "zips/antigravity_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/antigravity_3x.zip",
+      "sizeBytes": 119612827,
+      "sha256": "8cd0c1eaa4ad8544db08a7da027c3f0beb6244c1cfba33d65a3759d4e1b0e87c",
+      "clipFiles": 114,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "aria_reef_3x",
+      "id": "aria_reef_3x_shimeji",
+      "name": "Toko",
+      "shortName": "Toko",
+      "category": "Originals",
+      "archetype": "Muse",
+      "specialActionName": "Harmonics",
+      "bio": "Toko conducts the reef from a stage no wider than your windowsill.",
+      "quote": "I can hear the tide in this little shell.",
+      "palette": {
+        "bg": "#17122e",
+        "accent": "#7c5bae",
+        "text": "#f8fafc"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "CC-BY-4.0",
+      "zipFile": "zips/aria_reef_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/aria_reef_3x.zip",
+      "sizeBytes": 79514664,
+      "sha256": "8a21560c9192819e942655521d85c96310608bf85a99eaeef5dd660a8519758d",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "chopper_lit_hd_v2",
+      "id": "chopper_lit_hd_v2_shimeji",
+      "name": "Chopper · ShellLoom HD v2",
+      "shortName": "Chopper",
+      "category": "BYO Pack",
+      "archetype": "CHEERFUL",
+      "specialActionName": "Miracle Bounce",
+      "bio": "A tiny reindeer doctor with a blue backpack.",
+      "quote": "I packed snacks!",
+      "palette": {
+        "bg": "#F0F3FF",
+        "accent": "#6379CB",
+        "text": "#1E2540"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/chopper_lit_hd_v2.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/chopper_lit_hd_v2.zip",
+      "sizeBytes": 44461910,
+      "sha256": "d684b0b2dc1a1b0d4c874b2ecacda79c52d65e21d556780f1ff3d1d199aff860",
+      "clipFiles": 110,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "kaori_pastoral_3x",
+      "id": "kaori_pastoral_3x_shimeji",
+      "name": "Kaori · Ember Koi",
+      "shortName": "Kaori",
+      "category": "Chibi & Idol",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Koi Blaze",
+      "bio": "Kaori, the Ember Koi Mystic, brings the fish embroidered on her trousers to life with a flick of her wrist. She rides the evening breeze under a red paper parasol.",
+      "quote": "Still waters hide living embers. Watch the Koi Blaze rise!",
+      "palette": {
+        "bg": "#3f2f40",
+        "accent": "#f58138",
+        "text": "#fff5e0"
+      },
+      "author": "Set0ri · Codex",
+      "license": "CC-BY-4.0",
+      "zipFile": "zips/kaori_pastoral_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/kaori_pastoral_3x.zip",
+      "sizeBytes": 59254994,
+      "sha256": "ccb6435ecc9df9f477d3c5b31e1b62214cfe2e2eb9e89ef79c31775cbc0cc5ba",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "korra_stormglass_4x",
+      "id": "korra_stormglass_4x_shimeji",
+      "name": "Korra · Stormglass",
+      "shortName": "Korra",
+      "category": "Adventures",
+      "archetype": "CHIBI_CELEBRATOR",
+      "specialActionName": "Four Elements",
+      "bio": "",
+      "quote": "",
+      "palette": {
+        "bg": "#23243c",
+        "accent": "#b9afff",
+        "text": "#ffffff"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/korra_stormglass_4x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/korra_stormglass_4x.zip",
+      "sizeBytes": 128229497,
+      "sha256": "e28323ead9f1207f037525285d47f00eb22b7987f51430c83eec38112af8c9bf",
+      "clipFiles": 124,
+      "status": "Approved",
+      "starter": false
+    },
+    {
+      "slug": "lucy_netrunner_hd",
+      "id": "lucy_netrunner_hd_shimeji",
+      "name": "Lucy · ShellLoom HD",
+      "shortName": "Lucy",
+      "category": "Cyber & SciFi",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Moon signal",
+      "bio": "Lucy in her netrunner outfit. ShellLoom-latest HD, 70 animations at 512 px. Key poses drawn with OpenAI ImageGen.",
+      "quote": "Save me a spot on the moon.",
+      "palette": {
+        "bg": "#E5E9FA",
+        "accent": "#C8D8FF",
+        "text": "#282440"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/lucy_netrunner_hd.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/lucy_netrunner_hd.zip",
+      "sizeBytes": 57009405,
+      "sha256": "24dbbd00893126de8f74a90705142d97e3e2794a474b2888208dc27bb192cf26",
+      "clipFiles": 72,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "luffy_gear5_reed_6x",
+      "id": "luffy_gear5_reed_6x_shimeji",
+      "name": "Luffy · Gear 5 Reed Pen",
+      "shortName": "Luffy",
+      "category": "Adventures",
+      "archetype": "HYPERACTIVE",
+      "specialActionName": "Drums of Liberation",
+      "bio": "",
+      "quote": "",
+      "palette": {
+        "bg": "#23243c",
+        "accent": "#b9afff",
+        "text": "#ffffff"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/luffy_gear5_reed_6x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/luffy_gear5_reed_6x.zip",
+      "sizeBytes": 192721357,
+      "sha256": "b45723d02504638f2467170e39d852318994c2c37fdf63662653d6c1a0db18a2",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": false
+    },
+    {
+      "slug": "luffy_gear5_toon_6x",
+      "id": "luffy_gear5_toon_6x_shimeji",
+      "name": "Luffy · Gear 5 Toon",
+      "shortName": "Luffy",
+      "category": "Adventures",
+      "archetype": "HYPERACTIVE",
+      "specialActionName": "Drums of Liberation",
+      "bio": "",
+      "quote": "",
+      "palette": {
+        "bg": "#23243c",
+        "accent": "#b9afff",
+        "text": "#ffffff"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/luffy_gear5_toon_6x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/luffy_gear5_toon_6x.zip",
+      "sizeBytes": 375418837,
+      "sha256": "63e6ddafca1aaf79c8699e1842140db176c53ea9e52fc06436173aa7066168d6",
+      "clipFiles": 115,
+      "status": "Approved",
+      "starter": false
+    },
+    {
+      "slug": "luffy_reed_hd_v2",
+      "id": "luffy_reed_hd_v2_shimeji",
+      "name": "Luffy · ShellLoom HD v2",
+      "shortName": "Luffy",
+      "category": "BYO Pack",
+      "archetype": "HYPERACTIVE",
+      "specialActionName": "Dawn Laughter",
+      "bio": "A cheerful straw-hat captain with an elastic step.",
+      "quote": "Where are we headed?",
+      "palette": {
+        "bg": "#FFF1E7",
+        "accent": "#A02039",
+        "text": "#421C23"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/luffy_reed_hd_v2.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/luffy_reed_hd_v2.zip",
+      "sizeBytes": 42997373,
+      "sha256": "22d57b73e0b53e06d4370f2d867f175eb42e803bfb46b88a4c1908a1bec8f667",
+      "clipFiles": 159,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "orbi_navy_3x",
+      "id": "orbi_navy_3x_shimeji",
+      "name": "Orbi Navy · Blue Hour",
+      "shortName": "Orbi Navy",
+      "category": "Originals",
+      "archetype": "CHIBI_CELEBRATOR",
+      "specialActionName": "Blue hour",
+      "bio": "A night watch satellite with brass trim and a talent for finding lost stars.",
+      "quote": "",
+      "palette": {
+        "bg": "#E0E7FF",
+        "accent": "#536fae",
+        "text": "#151d40"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "CC-BY-4.0",
+      "zipFile": "zips/orbi_navy_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/orbi_navy_3x.zip",
+      "sizeBytes": 53473565,
+      "sha256": "3c81cdc90187a6d7a512276cd3cc0117b6bff146eef214f90914b78768e2342a",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "orbi_pink_3x",
+      "id": "orbi_pink_3x_shimeji",
+      "name": "Orbi Pink · Sugar Orbit",
+      "shortName": "Orbi Pink",
+      "category": "Originals",
+      "archetype": "CHIBI_CELEBRATOR",
+      "specialActionName": "Sugar orbit",
+      "bio": "A curious satellite that greets each keystroke with a little hop.",
+      "quote": "",
+      "palette": {
+        "bg": "#FCE7F3",
+        "accent": "#ffb3bf",
+        "text": "#642748"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "CC-BY-4.0",
+      "zipFile": "zips/orbi_pink_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/orbi_pink_3x.zip",
+      "sizeBytes": 53770542,
+      "sha256": "6b3f412feee468ba8a25d9bdb4b2a450ce4e1e63ecd68f21677b7a1b228fed3d",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "raven_etching_4x",
+      "id": "raven_etching_4x_shimeji",
+      "name": "Raven · Gothic Etching",
+      "shortName": "Raven",
+      "category": "Fantasy",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Wings of Dusk",
+      "bio": "",
+      "quote": "",
+      "palette": {
+        "bg": "#23243c",
+        "accent": "#b9afff",
+        "text": "#ffffff"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/raven_etching_4x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/raven_etching_4x.zip",
+      "sizeBytes": 183008963,
+      "sha256": "5b85f4564a57551882b9a0067df8f8ec34a6e1458907340caf4a7f9cd6e0ff74",
+      "clipFiles": 136,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "raven_paper_4x",
+      "id": "raven_paper_4x_shimeji",
+      "name": "Raven · Cut Paper",
+      "shortName": "Raven",
+      "category": "Fantasy",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Wings of Dusk",
+      "bio": "",
+      "quote": "",
+      "palette": {
+        "bg": "#23243c",
+        "accent": "#b9afff",
+        "text": "#ffffff"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/raven_paper_4x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/raven_paper_4x.zip",
+      "sizeBytes": 180099022,
+      "sha256": "2d681157e96a500f7688a21df518fd521fc224451284e169c6d884b787f8933a",
+      "clipFiles": 136,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "shadow_wolf_3x",
+      "id": "shadow_wolf_3x_shimeji",
+      "name": "Shadow Wolf · Kuro Okami",
+      "shortName": "Shadow Wolf",
+      "category": "Mascots & Cyber",
+      "archetype": "STOIC_WANDERER",
+      "specialActionName": "Moonlit Vigil",
+      "bio": "A watchful spirit with a white-tipped brush tail and the gold spiral of a forest guardian.",
+      "quote": "Follow the moon. I’ll watch the path.",
+      "palette": {
+        "bg": "#172636",
+        "accent": "#c99262",
+        "text": "#f7e9da"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/shadow_wolf_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/shadow_wolf_3x.zip",
+      "sizeBytes": 90088585,
+      "sha256": "b0f7c5ae0e4c7dde8f26d10336304c87ece9f5aaa6701a9cb5d1bb810c66bb30",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": false
+    },
+    {
+      "slug": "viper_lantern_3x",
+      "id": "viper_lantern_3x_shimeji",
+      "name": "Hina",
+      "shortName": "Hina",
+      "category": "Mascots & Cyber",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Lantern Wings",
+      "bio": "A rooftop courier with a hummingbird scout, a jade route finder and a scarlet scarf that carries her down on the wind.",
+      "quote": "Meet me above the red lanterns.",
+      "palette": {
+        "bg": "#141323",
+        "accent": "#dc2853",
+        "text": "#fff5e0"
+      },
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "CC-BY-4.0",
+      "zipFile": "zips/viper_lantern_3x.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/viper_lantern_3x.zip",
+      "sizeBytes": 68735374,
+      "sha256": "f9924b80b419f7d2a7285716a8067b802a61bc535704bb1189de2e0821d5bf62",
+      "clipFiles": 114,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "yor_plugsuit",
+      "id": "yor_plugsuit_shimeji",
+      "name": "Yor · ShellLoom-latest",
+      "shortName": "Yor",
+      "category": "BYO Pack",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Rose spell",
+      "bio": "Black suit, gold roses. Refreshed with the HD drawings and original 56 action routes.",
+      "quote": "I can keep you company while you work.",
+      "palette": {
+        "bg": "#F1E4D8",
+        "accent": "#B8574D",
+        "text": "#352537"
+      },
+      "author": "Local Studio",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/yor_plugsuit.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/yor_plugsuit.zip",
+      "sizeBytes": 58494804,
+      "sha256": "e3885af0c08d7c6d9a5f6c81bde39c2aabd984ef8e728c8da8a8f5658f831660",
+      "clipFiles": 56,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "yor_plugsuit_hd",
+      "id": "yor_plugsuit_hd_shimeji",
+      "name": "Yor · ShellLoom HD",
+      "shortName": "Yor",
+      "category": "BYO Pack",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Rose spell",
+      "bio": "Black suit, gold roses. 768 px idle, walk, run and pickup.",
+      "quote": "I can keep you company while you work.",
+      "palette": {
+        "bg": "#F1E4D8",
+        "accent": "#B8574D",
+        "text": "#352537"
+      },
+      "author": "Local Studio",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/yor_plugsuit_hd.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/yor_plugsuit_hd.zip",
+      "sizeBytes": 59499813,
+      "sha256": "21c4c4c4cf4bd97fbd0d9fd9ef2366087c60925535ea6e55597c39007824fe2d",
+      "clipFiles": 59,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "yor_thorn_dress_hd",
+      "id": "yor_thorn_dress_hd_shimeji",
+      "name": "Yor · Thorn Princess HD",
+      "shortName": "Yor",
+      "category": "BYO Pack",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Rose spell",
+      "bio": "A black evening dress lined in crimson. 60 illustrated actions, including typing.",
+      "quote": "I can keep you company while you work.",
+      "palette": {
+        "bg": "#F7E8E7",
+        "accent": "#9A243B",
+        "text": "#352537"
+      },
+      "author": "Local Studio",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/yor_thorn_dress_hd.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/yor_thorn_dress_hd.zip",
+      "sizeBytes": 14404910,
+      "sha256": "d7b0df3ddb60f2b1790ba65db6bd347a0754294ad8c4201d877530dded6006d4",
+      "clipFiles": 60,
+      "status": "Needs work",
+      "starter": false
+    },
+    {
+      "slug": "zero_two_mesh_hd_v2",
+      "id": "zero_two_mesh_hd_v2_shimeji",
+      "name": "Zero Two · ShellLoom HD v2",
+      "shortName": "Zero Two",
+      "category": "BYO Pack",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Scarlet Ascent",
+      "bio": "An ace pilot in a red and burgundy flight suit.",
+      "quote": "Ready for takeoff?",
+      "palette": {
+        "bg": "#FAE6E9",
+        "accent": "#951D3D",
+        "text": "#321321"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/zero_two_mesh_hd_v2.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/zero_two_mesh_hd_v2.zip",
+      "sizeBytes": 41689000,
+      "sha256": "ecebc29b09b5e5ddaf021ccb36162cbf82985bce07ff60e18e8d3a33d11569fb",
+      "clipFiles": 112,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "milk_pastoral_hd",
+      "id": "milk_pastoral_hd_shimeji",
+      "name": "Milk",
+      "shortName": "Milk",
+      "category": "Mascots & Cyber",
+      "archetype": "CHIBI_CELEBRATOR",
+      "specialActionName": "Moon Moth",
+      "bio": "A snowy little bird with a sleepy stare. Three soft feathers grow into a crown.",
+      "quote": "Did I sleep through breakfast?",
+      "palette": {
+        "bg": "#FFF6E5",
+        "accent": "#F1A13D",
+        "text": "#482C23"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/milk_pastoral_hd.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/milk_pastoral_hd.zip",
+      "sizeBytes": 943050410,
+      "sha256": "135a088134a887a486e057d45e87db038ed7881f85eb7c9ba2c3e69e16191024",
+      "clipFiles": 169,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "nightlight_pastoral_hd",
+      "id": "nightlight_pastoral_hd_shimeji",
+      "name": "Oden",
+      "shortName": "Oden",
+      "category": "Mascots & Cyber",
+      "archetype": "STOIC_WANDERER",
+      "specialActionName": "Forest Keeper",
+      "bio": "A black wolf with a crescent egg and three blue marks. His playful bow stays with him all the way to the Forest Keeper.",
+      "quote": "I heard you through the shell.",
+      "palette": {
+        "bg": "#162638",
+        "accent": "#A5D7EB",
+        "text": "#FFFAEF"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/nightlight_pastoral_hd.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/nightlight_pastoral_hd.zip",
+      "sizeBytes": 975014554,
+      "sha256": "e5abd4e5ae6bc76c224d2562f20d0953c52a89de18b67c4a4b0d45d88ec0c07f",
+      "clipFiles": 169,
+      "status": "Approved",
+      "starter": true
+    },
+    {
+      "slug": "ruby_pastoral_hd",
+      "id": "ruby_pastoral_hd_shimeji",
+      "name": "Eris",
+      "shortName": "Eris",
+      "category": "Fantasy",
+      "archetype": "ALOOF_CONFIDENT",
+      "specialActionName": "Phoenix Bloom",
+      "bio": "Eris follows fireflies through the orchard. She keeps the last cherry for you.",
+      "quote": "Look, it landed on my glove.",
+      "palette": {
+        "bg": "#FFF1E7",
+        "accent": "#A02039",
+        "text": "#421C23"
+      },
+      "author": "OpenAI Codex",
+      "license": "Custom / Local BYO",
+      "zipFile": "zips/ruby_pastoral_hd.zip",
+      "downloadUrl": "https://github.com/Set0ri/GhostShell-shell-packs/releases/download/shells-2026.12.15/ruby_pastoral_hd.zip",
+      "sizeBytes": 805275044,
+      "sha256": "4a8921600c17944467484dddc099ad9c701089292d9c4e1f6e4394bc33a99452",
+      "clipFiles": 173,
+      "status": "Approved",
+      "starter": true
     }
   ]
 }

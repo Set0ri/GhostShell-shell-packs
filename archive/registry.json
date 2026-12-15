@@ -1,7 +1,7 @@
 {
   "version": 1,
   "count": 3,
-  "repository": "https://github.com/Set0ri/Shelldex",
+  "repository": "https://github.com/Set0ri/GhostShell-shell-packs",
   "shells": [
     {
       "slug": "carmine_sweetheart",
@@ -22,7 +22,10 @@
       "zipFile": "zips/carmine_sweetheart.zip",
       "sha256": "a9f82fbed0b98e1e68c34acd811ec10028203dc0ee023ac854855385066f6a2d",
       "sizeBytes": 826516,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/carmine_sweetheart.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/carmine_sweetheart.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 2
     },
     {
       "slug": "key_wanderer",
@@ -43,7 +46,10 @@
       "zipFile": "zips/key_wanderer.zip",
       "sha256": "e12f406a64af56f59ffa97322b1fbaa09aaac639b3609fbc71b04d14ad023876",
       "sizeBytes": 731217,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/key_wanderer.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/key_wanderer.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 2
     },
     {
       "slug": "spotlight_dancer",
@@ -64,7 +70,10 @@
       "zipFile": "zips/spotlight_dancer.zip",
       "sha256": "d588140ab39482d3e5136842b980b66fe2f67fd75d3f951c2ca783dfa23de6e6",
       "sizeBytes": 877571,
-      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/spotlight_dancer.zip"
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/d26941fc8701a7caf29fa01bd137825b444037b1/zips/spotlight_dancer.zip",
+      "author": "Local Migration",
+      "license": "Custom / Local BYO",
+      "clipFiles": 2
     }
   ]
 }
