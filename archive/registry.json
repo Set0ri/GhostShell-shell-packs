@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "count": 3,
+  "repository": "https://github.com/Set0ri/Shelldex",
+  "shells": [
+    {
+      "slug": "carmine_sweetheart",
+      "id": "carmine_sweetheart_shimeji",
+      "name": "Carmine Sweetheart",
+      "shortName": "Carmine",
+      "archetype": "ALOOF_CONFIDENT",
+      "category": "Anime Legends",
+      "palette": {
+        "bg": "#FFE4E6",
+        "accent": "#FECDD3",
+        "text": "#881337"
+      },
+      "specialActionName": "Honey Kiss",
+      "quote": "Partner! Let's make today sweet!",
+      "bio": "Teasing crimson-horned sweetheart enjoying sweet honey toast.",
+      "fps": 24,
+      "zipFile": "zips/carmine_sweetheart.zip",
+      "sha256": "a9f82fbed0b98e1e68c34acd811ec10028203dc0ee023ac854855385066f6a2d",
+      "sizeBytes": 826516,
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/carmine_sweetheart.zip"
+    },
+    {
+      "slug": "key_wanderer",
+      "id": "key_wanderer_shimeji",
+      "name": "Key Wanderer",
+      "shortName": "Key",
+      "archetype": "COSMIC_FLOAT",
+      "category": "Cosmic & Mythic",
+      "palette": {
+        "bg": "#E0F2FE",
+        "accent": "#BAE6FD",
+        "text": "#075985"
+      },
+      "specialActionName": "Starlight Key Spark",
+      "quote": "My friends are my strength!",
+      "bio": "Buoyant starlight key wielder leaping across window horizons with starlight sparks.",
+      "fps": 24,
+      "zipFile": "zips/key_wanderer.zip",
+      "sha256": "e12f406a64af56f59ffa97322b1fbaa09aaac639b3609fbc71b04d14ad023876",
+      "sizeBytes": 731217,
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/key_wanderer.zip"
+    },
+    {
+      "slug": "spotlight_dancer",
+      "id": "spotlight_dancer_shimeji",
+      "name": "Spotlight Dancer",
+      "shortName": "Spotlight",
+      "archetype": "CHIBI_CELEBRATOR",
+      "category": "Chibi & Idol",
+      "palette": {
+        "bg": "#FFE4E6",
+        "accent": "#FECDD3",
+        "text": "#881337"
+      },
+      "specialActionName": "Spotlight Kick",
+      "quote": "Hit the spotlight! Energy at maximum!",
+      "bio": "Magnetic main dancer bursting with sunshine energy and runway swagger.",
+      "fps": 24,
+      "zipFile": "zips/spotlight_dancer.zip",
+      "sha256": "d588140ab39482d3e5136842b980b66fe2f67fd75d3f951c2ca783dfa23de6e6",
+      "sizeBytes": 877571,
+      "downloadUrl": "https://raw.githubusercontent.com/Set0ri/Shelldex/main/zips/spotlight_dancer.zip"
+    }
+  ]
+}
