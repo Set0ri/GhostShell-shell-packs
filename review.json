@@ -1,0 +1,682 @@
+[
+  {
+    "slug": "automata_blade",
+    "name": "Automata Blade",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "bamboo_guardian",
+    "name": "Bamboo Guardian",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "candy_reindeer",
+    "name": "Candy Reindeer",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "carmine_pilot",
+    "name": "Carmine Pilot",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "chronobreak_scout",
+    "name": "Chronobreak Scout",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "cola_cyborg",
+    "name": "Cola Cyborg",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "cozy_hoodie_chibi",
+    "name": "Cozy Hoodie Chibi",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "crimson_ace",
+    "name": "Crimson Ace",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "elastic_captain",
+    "name": "Elastic Captain",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "elemental_champion",
+    "name": "Elemental Champion",
+    "status": "Needs work",
+    "detail": "Older edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "emerald_empress",
+    "name": "Emerald Empress",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "flame_chef",
+    "name": "Flame Chef",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "flash_goddess",
+    "name": "Flash Goddess",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "flora_archaeologist",
+    "name": "Flora Archaeologist",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "forest_automaton",
+    "name": "Forest Automaton",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "gilded_stateswoman",
+    "name": "Gilded Stateswoman",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "hex_sheriff",
+    "name": "Hex Sheriff",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "horned_darling",
+    "name": "Horned Darling",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "impact_brawler",
+    "name": "Impact Brawler",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "lavender_fist",
+    "name": "Lavender Fist",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "limitless_sorcerer",
+    "name": "Limitless Sorcerer",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "loose_cannon",
+    "name": "Loose Cannon",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "lunar_lounger",
+    "name": "Lunar Lounger",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "masked_tactician",
+    "name": "Masked Tactician",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "moon_guardian",
+    "name": "Moon Guardian",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "ocean_paladin",
+    "name": "Ocean Paladin",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "plugsuit_pilot_zero",
+    "name": "Plugsuit Pilot Zero",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "prism_netrunner",
+    "name": "Prism Netrunner",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "rubber_pirate",
+    "name": "Rubber Pirate",
+    "status": "Approved",
+    "detail": "Classic moves",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "ruby_idol",
+    "name": "Ruby Idol",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "scarlet_duelist",
+    "name": "Scarlet Duelist",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "serpent_duelist",
+    "name": "Serpent Duelist",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "serpent_heiress",
+    "name": "Serpent Heiress",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "shadow_mystic",
+    "name": "Shadow Mystic",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "shadow_wolf",
+    "name": "Shadow Wolf",
+    "status": "Needs work",
+    "detail": "Older edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "skate_cadet",
+    "name": "Skate Cadet",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "slingshot_inventor",
+    "name": "Slingshot Inventor",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "soul_bard",
+    "name": "Soul Bard",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "spatial_surgeon",
+    "name": "Spatial Surgeon",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "steam_brawler",
+    "name": "Steam Brawler",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "steam_bruiser",
+    "name": "Steam Bruiser",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "sun_liberator",
+    "name": "Sun Liberator",
+    "status": "Needs work",
+    "detail": "Older edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "thorn_assassin",
+    "name": "Thorn Assassin",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "triple_blade_wanderer",
+    "name": "Triple Blade Wanderer",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "vocal_cyber_idol",
+    "name": "Vocal Cyber Idol",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "weather_navigator",
+    "name": "Weather Navigator",
+    "status": "Needs work",
+    "detail": "Remake queued",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "antigravity_3x",
+    "name": "Antigravity · Starfall",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "aria_reef_3x",
+    "name": "Toko",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "chopper_lit_hd_v2",
+    "name": "Chopper · ShellLoom HD v2",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "kaori_pastoral_3x",
+    "name": "Kaori · Ember Koi",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "korra_stormglass_4x",
+    "name": "Korra · Stormglass",
+    "status": "Approved",
+    "detail": "Reviewed HD edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "lucy_netrunner_hd",
+    "name": "Lucy · ShellLoom HD",
+    "status": "Needs work",
+    "detail": "38/110 required actions",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "luffy_gear5_reed_6x",
+    "name": "Luffy · Gear 5 Reed Pen",
+    "status": "Approved",
+    "detail": "Reviewed HD edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "luffy_gear5_toon_6x",
+    "name": "Luffy · Gear 5 Toon",
+    "status": "Approved",
+    "detail": "Reviewed HD edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "luffy_reed_hd_v2",
+    "name": "Luffy · ShellLoom HD v2",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "orbi_navy_3x",
+    "name": "Orbi Navy · Blue Hour",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "orbi_pink_3x",
+    "name": "Orbi Pink · Sugar Orbit",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "raven_etching_4x",
+    "name": "Raven · Gothic Etching",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "raven_paper_4x",
+    "name": "Raven · Cut Paper",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "shadow_wolf_3x",
+    "name": "Shadow Wolf · Kuro Okami",
+    "status": "Approved",
+    "detail": "Reviewed HD edition",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "viper_lantern_3x",
+    "name": "Hina",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "yor_plugsuit",
+    "name": "Yor · ShellLoom-latest",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "yor_plugsuit_hd",
+    "name": "Yor · ShellLoom HD",
+    "status": "Needs work",
+    "detail": "38/110 required actions",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "yor_thorn_dress_hd",
+    "name": "Yor · Thorn Princess HD",
+    "status": "Needs work",
+    "detail": "38/110 required actions",
+    "starter": false,
+    "source": "download"
+  },
+  {
+    "slug": "zero_two_mesh_hd_v2",
+    "name": "Zero Two · ShellLoom HD v2",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "milk_pastoral_hd",
+    "name": "Milk",
+    "status": "Approved",
+    "detail": "67/67 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "nightlight_pastoral_hd",
+    "name": "Oden",
+    "status": "Approved",
+    "detail": "67/67 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "ruby_pastoral_hd",
+    "name": "Eris",
+    "status": "Approved",
+    "detail": "110/110 required actions",
+    "starter": true,
+    "source": "download"
+  },
+  {
+    "slug": "antigravity",
+    "name": "Antigravity",
+    "status": "Needs work",
+    "detail": "12/110 required actions",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "aria",
+    "name": "Toko Classic",
+    "status": "Approved",
+    "detail": "Classic moves",
+    "starter": true,
+    "source": "built-in"
+  },
+  {
+    "slug": "cyber_ta",
+    "name": "Cyber Ta",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "cyra",
+    "name": "Cyra",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "ghostshell",
+    "name": "GhostShell",
+    "status": "Approved",
+    "detail": "Classic moves",
+    "starter": true,
+    "source": "built-in"
+  },
+  {
+    "slug": "ghostshell_ghost",
+    "name": "Ghost",
+    "status": "Approved",
+    "detail": "Classic moves",
+    "starter": true,
+    "source": "built-in"
+  },
+  {
+    "slug": "ignis",
+    "name": "Ignis",
+    "status": "Needs work",
+    "detail": "18/110 required actions",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "kaori",
+    "name": "Kaori",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "orbi_navy",
+    "name": "Orbi Navy",
+    "status": "Approved",
+    "detail": "Classic moves",
+    "starter": true,
+    "source": "built-in"
+  },
+  {
+    "slug": "orbi_pink",
+    "name": "Orbi Pink",
+    "status": "Approved",
+    "detail": "Classic moves",
+    "starter": true,
+    "source": "built-in"
+  },
+  {
+    "slug": "starlight_witch",
+    "name": "Starlight Witch",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "vesper",
+    "name": "Vesper",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "viper",
+    "name": "Hina Classic",
+    "status": "Needs work",
+    "detail": "Awaiting review",
+    "starter": false,
+    "source": "built-in"
+  },
+  {
+    "slug": "spotlight_dancer",
+    "name": "Lisa",
+    "status": "To do",
+    "detail": "Remake",
+    "starter": false,
+    "source": "planned"
+  },
+  {
+    "slug": "mote",
+    "name": "Mote",
+    "status": "To do",
+    "detail": "New",
+    "starter": false,
+    "source": "planned"
+  },
+  {
+    "slug": "makima",
+    "name": "Makima",
+    "status": "To do",
+    "detail": "New",
+    "starter": false,
+    "source": "planned"
+  },
+  {
+    "slug": "reze",
+    "name": "Reze",
+    "status": "To do",
+    "detail": "New",
+    "starter": false,
+    "source": "planned"
+  }
+]
