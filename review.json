@@ -404,7 +404,7 @@
     "name": "Korra · Stormglass",
     "status": "Approved",
     "detail": "Reviewed HD edition",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -420,7 +420,7 @@
     "name": "Luffy · Gear 5 Reed Pen",
     "status": "Approved",
     "detail": "Reviewed HD edition",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -428,7 +428,7 @@
     "name": "Luffy · Gear 5 Toon",
     "status": "Approved",
     "detail": "Reviewed HD edition",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -460,7 +460,7 @@
     "name": "Raven · Gothic Etching",
     "status": "Needs work",
     "detail": "Awaiting review",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -476,7 +476,7 @@
     "name": "Shadow Wolf · Kuro Okami",
     "status": "Approved",
     "detail": "Reviewed HD edition",
-    "starter": false,
+    "starter": true,
     "source": "download"
   },
   {
@@ -656,27 +656,139 @@
     "source": "planned"
   },
   {
-    "slug": "mote",
+    "name": "Ignis · Papercraft",
+    "slug": "ignis_papercraft_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Black Nika",
+    "slug": "black_nika_4x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "115 actions"
+  },
+  {
     "name": "Mote",
-    "status": "To do",
-    "detail": "New",
-    "starter": false,
-    "source": "planned"
+    "slug": "mote_24fps",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
   },
   {
-    "slug": "makima",
+    "name": "Brio",
+    "slug": "brio_24fps",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Olo",
+    "slug": "olo_24fps",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "C.C. · Lily & Pilot",
+    "slug": "cc_paper_lily_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
     "name": "Makima",
-    "status": "To do",
-    "detail": "New",
-    "starter": false,
-    "source": "planned"
+    "slug": "makima_24fps",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
   },
   {
-    "slug": "reze",
-    "name": "Reze",
-    "status": "To do",
-    "detail": "New",
-    "starter": false,
-    "source": "planned"
+    "name": "Reze · Paper Eclipse",
+    "slug": "reze_paper_violet_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Starlight Witch · Paper Astrolabe",
+    "slug": "starlight_witch_paper_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Cyber TA · Clover",
+    "slug": "cyber_ta_v12b_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Gojo · Infinity",
+    "slug": "gojo_infinity_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Yoruichi · Sunset arc",
+    "slug": "yoruichi_sunset_arc_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "122 actions"
+  },
+  {
+    "name": "Nami · East Blue",
+    "slug": "nami_east_blue_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Nami · Scarlet",
+    "slug": "nami_scarlet_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Nami · Sunwash",
+    "slug": "nami_sunwash_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Ekko · Firelight",
+    "slug": "ekko_firelight_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
+  },
+  {
+    "name": "Nezuko · Chopper light",
+    "slug": "nezuko_snow_blossom_3x",
+    "starter": true,
+    "source": "download",
+    "status": "Playback pending",
+    "detail": "114 actions"
   }
 ]

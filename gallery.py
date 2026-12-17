@@ -1,6 +1,6 @@
 """Build the ShellDex contact sheet and the app's searchable Markdown index.
 
-Run python3 gallery.py ../GhostShell-OSS /path/to/hd/downloads after verify.py.
+Run python3 gallery.py ../GhostShell-OSS /path/to/downloads after verify.py.
 Requires Node.js with the app's pinned desktop dependencies. The optional
 second path lets the sheet use the original stills from downloaded packs.
 """
@@ -15,28 +15,26 @@ from pathlib import Path
 
 here = Path(__file__).resolve().parent
 app = Path(sys.argv[1]).resolve()
-hd = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else None
+downloads = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else None
 renderer = app / "desktop_electron"
 review = json.loads((here / "review.json").read_text(encoding="utf8"))
 catalog = {x["slug"]: x for x in json.loads((here / "registry.json").read_text(encoding="utf8"))["shells"]}
-assert list(catalog.values()) == json.loads((app / "packs/registry.json").read_text(encoding="utf8"))["shells"]
 assert set(catalog) == {x["slug"] for x in review if x["source"] == "download"}
 builtins = {p.name for p in (app / "assets/characters").iterdir() if p.is_dir()}
 assert builtins == {x["slug"] for x in review if x["slug"] not in catalog and x["source"] != "planned"}
 dex = "https://github.com/Set0ri/GhostShell-shell-packs"
-groups = ["Built in", "HD packs", "Classic packs"]
-colors = ["#54dfbd", "#c2a6ff", "#ffb568"]
+groups = ["Built in", "Community"]
+colors = ["#54dfbd", "#c2a6ff"]
 palettes = [
     ["#d5f4ec", "#b8e8e3", "#cce8f6", "#ccf0df"],
     ["#e1d9ff", "#efdaf4", "#cddafb", "#f4dfea"],
-    ["#ffebc8", "#ffe0d0", "#fbe3cf", "#f9efce"],
 ]
 
 
 def group(row):
     if row["slug"] in builtins:
         return 0
-    return 1 if "/releases/download/" in catalog[row["slug"]]["downloadUrl"] else 2
+    return 1
 
 
 def picture(row):
@@ -70,8 +68,11 @@ def portrait(row):
     slug = row["slug"]
     if slug in builtins:
         return (app / picture(row)).read_bytes()
-    directory = hd if group(row) == 1 else here / "zips"
-    if not directory:
+    portrait = here / "previews" / (slug + ".png")
+    if portrait.exists():
+        return portrait.read_bytes()
+    directory = downloads if "/releases/download/" in catalog[slug]["downloadUrl"] else here / "zips"
+    if not directory or not (directory / (slug + ".zip")).exists():
         return (app / picture(row)).read_bytes()
     # Use only the first frame of this edition, just like the in-app store.
     with zipfile.ZipFile(directory / (slug + ".zip")) as pack:
@@ -95,7 +96,7 @@ def sheet():
              '<path d="M65 61v9m20-9v9" stroke="#11182b" stroke-linecap="round" stroke-width="7"/>',
              '<text x="134" y="86" font-size="58" font-weight="750" letter-spacing="-2">ShellDex</text>',
              f'<text x="405" y="83" fill="#b3bed5" font-size="27">{len(rows)} companions</text>']
-    for g, x in enumerate((910, 1170, 1430)):
+    for g, x in enumerate((1120, 1380)):
         count = sum(group(r) == g for r in rows)
         parts.extend([f'<circle cx="{x}" cy="72" r="10" fill="{colors[g]}"/>',
                       f'<text x="{x+24}" y="81" font-weight="600" font-size="26">{count} {groups[g]}</text>'])
@@ -125,7 +126,7 @@ def sheet():
 def index():
     output = ["# Shell index", "",
               f"[Get more shells in ShellDex]({dex}#readme) · [Install and build](install-companions.md) · [Back to the app](../README.md)", "",
-              "Find an edition by name with **Ctrl+F** or **⌘F**. Select its portrait to see the matching ShellDex entry and download size. In the desktop store, choose the same edition to install it.", "",
+              "Find an edition by name with **Ctrl+F** or **⌘F**. Select its portrait to see the matching ShellDex entry and download size. In Shell Atelier, choose **Browse community shells**, then **Install shell**.", "",
               " · ".join(f"[{name}](#{name.lower().replace(' ', '-')})" for name in groups), ""]
     for g, name in enumerate(groups):
         output.extend(["## " + name, ""])
@@ -136,7 +137,9 @@ def index():
             slug = row["slug"]
             title = escape(row["name"])
             link = dex + "#shell-" + slug
-            card = f'<a href="{link}"><img src="../{picture(row)}" alt="{title}" width="80"><br><strong>{title}</strong></a>'
+            ref = catalog.get(slug, {}).get("previewRef")
+            src = f"https://raw.githubusercontent.com/Set0ri/GhostShell-shell-packs/{ref}/previews/{slug}.png" if ref else "../" + picture(row)
+            card = f'<a href="{link}"><img src="{src}" alt="{title}" width="80"><br><strong>{title}</strong></a>'
             size = "Included" if g == 0 else f'{catalog[slug]["sizeBytes"]/1_000_000:.1f} MB'
             cards.append(f'<td align="center" width="25%">{card}<br><sub>{i:02} · {size}</sub></td>')
         output.append("<table>")

@@ -8,12 +8,30 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 release = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 active = json.loads((root / 'registry.json').read_text())
-retired = json.loads((root / 'archive/registry.json').read_text())
 reviews = json.loads((root / 'review.json').read_text())
 assert len(active['shells']) == active['count']
-assert len(retired['shells']) == retired['count']
 assert len({r['slug'] for r in reviews}) == len(reviews)
 assert {r['slug'] for r in reviews if r['source'] == 'download'} == {r['slug'] for r in active['shells']}
+included = active['included']
+assert {r['slug'] for r in included} == {r['slug'] for r in reviews if r['source'] == 'built-in'}
+assert all('downloadUrl' not in r and 'zipFile' not in r for r in included)
+rows = active['shells'] + included
+assert len({r['id'] for r in rows}) == len({r['slug'] for r in rows}) == len(rows)
+assert all(not r.get('localOnly') for r in rows)
+assert all(r['id'] == r['slug'] + '_shimeji' for r in active['shells'])
+starters = sorted(r['starterOrder'] for r in rows if r.get('starter'))
+assert starters == list(range(1, len(starters)+1))
+assert {r['slug'] for r in reviews if r['starter']} == {r['slug'] for r in rows if r.get('starter')}
+sums = {path: sha for sha, path in (line.split() for line in (root / 'SHA256SUMS').read_text().splitlines())}
+for row in active['shells']:
+    assert sums[row['zipFile']] == row['sha256']
+    if row.get('previewRef'):
+        assert (root / 'previews' / (row['slug'] + '.png')).is_file()
+print(f'Checked {len(rows)} public shells and {len(starters)} starters.')
+if sys.argv[1:] == ['--registry-only']:
+    sys.exit(0)
+retired = json.loads((root / 'archive/registry.json').read_text())
+assert len(retired['shells']) == retired['count']
 seen = set()
 checked = 0
 for item in active['shells'] + retired['shells']:
@@ -41,4 +59,4 @@ for item in active['shells'] + retired['shells']:
     checked += 1
 print(f'Checked {checked} of {len(seen)} ZIPs including the archive.')
 if not release:
-    print('Pass the directory of downloaded release assets to include HD files.')
+    print('Pass the directory of downloaded release assets to include release assets.')
