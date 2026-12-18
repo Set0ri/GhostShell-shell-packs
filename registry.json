@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 85,
+  "count": 87,
   "repository": "https://github.com/Set0ri/GhostShell-shell-packs",
   "shells": [
     {
@@ -4359,6 +4359,68 @@
       "status": "Playback pending",
       "starter": true,
       "starterOrder": 40
+    },
+    {
+      "slug": "kaajal",
+      "id": "kaajal_shimeji",
+      "name": "Kaajal",
+      "shortName": "Kaajal",
+      "archetype": "STOIC_WANDERER",
+      "category": "Originals",
+      "palette": {
+        "bg": "#143930",
+        "accent": "#EDBE70",
+        "text": "#FFF6DD"
+      },
+      "specialActionName": "Avatar State",
+      "quote": "Give me a second. I can feel it under my feet.",
+      "bio": "An earthbender in jade and gold. A quiet breath, a crooked smile, then the ground begins to move.",
+      "fps": 24,
+      "zipFile": "zips/kaajal.zip",
+      "sha256": "ac274394274a81bb4d54fc1ac4b22e1ef4d8898792f12952691a233197cdd0cf",
+      "sizeBytes": 281410415,
+      "downloadUrl": "https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.19/kaajal.zip",
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "Custom / Local BYO",
+      "date": "2026-12-18",
+      "actionCount": 118,
+      "frameCount": 5320,
+      "starter": true,
+      "clipFiles": 236,
+      "status": "Approved",
+      "previewRef": "ad1546d32d9c52d3227a587630c80636338561b5",
+      "starterOrder": 41
+    },
+    {
+      "slug": "mother",
+      "id": "mother_shimeji",
+      "name": "Mother",
+      "shortName": "Mother",
+      "archetype": "CHIBI_CELEBRATOR",
+      "category": "Originals",
+      "palette": {
+        "bg": "#FFF0DE",
+        "accent": "#DE6246",
+        "text": "#552C27"
+      },
+      "specialActionName": "Flying Kiss",
+      "quote": "Come sit for a minute. Tell me about your day.",
+      "bio": "A coral kurta, a flying kiss and a dance step for every occasion.",
+      "fps": 24,
+      "zipFile": "zips/mother.zip",
+      "sha256": "e676f5d6ab8d9c2bd134169bffefa4d6c219e3551bb9adf3542e092b3cef3ddd",
+      "sizeBytes": 163040613,
+      "downloadUrl": "https://github.com/Set0ri/Shelldex/releases/download/shells-2026.12.19/mother.zip",
+      "author": "Set0ri & GhostShell Contributors · Codex",
+      "license": "Custom / Local BYO",
+      "date": "2026-12-19",
+      "actionCount": 114,
+      "frameCount": 5128,
+      "starter": true,
+      "clipFiles": 228,
+      "status": "Approved",
+      "previewRef": "ad1546d32d9c52d3227a587630c80636338561b5",
+      "starterOrder": 42
     }
   ],
   "included": [
