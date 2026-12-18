@@ -23,7 +23,7 @@ assert list(catalog.values()) == json.loads((app / "packs/registry.json").read_t
 assert set(catalog) == {x["slug"] for x in review if x["source"] == "download"}
 builtins = {p.name for p in (app / "assets/characters").iterdir() if p.is_dir()}
 assert builtins == {x["slug"] for x in review if x["slug"] not in catalog and x["source"] != "planned"}
-dex = "https://github.com/Set0ri/GhostShell-shell-packs"
+dex = "https://github.com/Set0ri/Shelldex"
 groups = ["Built in", "HD packs", "Classic packs"]
 colors = ["#54dfbd", "#c2a6ff", "#ffb568"]
 palettes = [
