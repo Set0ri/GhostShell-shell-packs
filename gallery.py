@@ -21,7 +21,9 @@ review = json.loads((here / "review.json").read_text(encoding="utf8"))
 catalog = {x["slug"]: x for x in json.loads((here / "registry.json").read_text(encoding="utf8"))["shells"]}
 assert list(catalog.values()) == json.loads((app / "packs/registry.json").read_text(encoding="utf8"))["shells"]
 assert set(catalog) == {x["slug"] for x in review if x["source"] == "download"}
-builtins = {p.name for p in (app / "assets/characters").iterdir() if p.is_dir()}
+bundled = {p.name for p in (app / "assets/characters").iterdir() if p.is_dir()}
+# Show a bundled shell with an HD upgrade once, alongside the downloads.
+builtins = bundled - catalog.keys()
 assert builtins == {x["slug"] for x in review if x["slug"] not in catalog and x["source"] != "planned"}
 dex = "https://github.com/Set0ri/Shelldex"
 groups = ["Built in", "HD packs", "Classic packs"]
@@ -138,6 +140,8 @@ def index():
             link = dex + "#shell-" + slug
             card = f'<a href="{link}"><img src="../{picture(row)}" alt="{title}" width="80"><br><strong>{title}</strong></a>'
             size = "Included" if g == 0 else f'{catalog[slug]["sizeBytes"]/1_000_000:.1f} MB'
+            if slug in bundled and g != 0:
+                size = "Included · HD " + size
             cards.append(f'<td align="center" width="25%">{card}<br><sub>{i:02} · {size}</sub></td>')
         output.append("<table>")
         for start in range(0, len(cards), 4):
